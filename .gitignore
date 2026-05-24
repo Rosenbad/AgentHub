@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Database
+*.db
+*.sqlite3
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Claude / AI tools
+.claude/
+.atomcode/
+.codeartsdoer/
+
+# Backend runtime files
+backend/outputs/
+backend/previews/
+backend/deployments/
+backend/agenthub.db
+backend/logs/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.nuxt/
+frontend/.output/
+
+# Test / debug scripts
+backend/_comprehensive_test.py
+backend/_check_db.py
+backend/_debug_put.py
+backend/_list_wf.py
+backend/_test_proxy.py
+backend/_test_put.py
+backend/test_http_api.py
+frontend/_test_ollama.ps1
+
+# Alembic
+backend/alembic/versions/
+
+# pytest
+backend/.pytest_cache/

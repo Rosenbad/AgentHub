@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy[asyncio]
+aiosqlite
+pydantic
+python-dotenv
+httpx
+beautifulsoup4
+lxml
+docker>=6.0.0
+pydantic-settings>=2.0.0
+duckduckgo-search>=7.0.0

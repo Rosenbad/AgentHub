@@ -1,0 +1,883 @@
+/* ============================================================
+   AgentHub 全局样式 — 中国风
+   ============================================================ */
+:root {
+  --cn-ink: #2c2c2c;
+  --cn-ink-light: #5a5a5a;
+  --cn-paper: #f7f3ed;
+  --cn-paper-dark: #efe8dc;
+  --cn-vermilion: #c23a2b;
+  --cn-vermilion-light: #e85d4e;
+  --cn-gold: #c9a84c;
+  --cn-gold-light: #e0c878;
+  --cn-jade: #3a8a7a;
+  --cn-jade-light: #5ab5a3;
+  --cn-indigo: #2e4a7a;
+  --cn-indigo-light: #4a6fa5;
+  --cn-cloud: rgba(200, 190, 170, 0.08);
+  --cn-border: #d9d0c1;
+  --cn-border-light: #e8e0d4;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Noto Serif SC', 'Source Han Serif SC', 'STSong', 'SimSun',
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  color: var(--cn-ink);
+  background: var(--cn-paper);
+}
+
+#app {
+  height: 100%;
+}
+
+a {
+  color: var(--cn-vermilion);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: var(--cn-vermilion-light);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--cn-border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* ============================================================
+   深色模式 — 墨夜中国风
+   ============================================================ */
+html.dark {
+  color-scheme: dark;
+  --cn-ink: #e8e0d4 !important;
+  --cn-ink-light: #b8a898 !important;
+  --cn-paper: #484240 !important;
+  --cn-paper-dark: #544e48 !important;
+  --cn-vermilion: #e85d4e !important;
+  --cn-vermilion-light: #f08070 !important;
+  --cn-gold: #e0c878 !important;
+  --cn-gold-light: #f0dc98 !important;
+  --cn-jade: #5ab5a3 !important;
+  --cn-jade-light: #7ad4c2 !important;
+  --cn-indigo: #6a8fc0 !important;
+  --cn-indigo-light: #8ab0e0 !important;
+  --cn-cloud: rgba(232, 224, 212, 0.1) !important;
+  --cn-border: #6a6458 !important;
+  --cn-border-light: #7a7468 !important;
+
+  --el-bg-color-page: #484240 !important;
+  --el-bg-color: #544e48 !important;
+  --el-bg-color-overlay: #544e48 !important;
+  --el-text-color-primary: #e8e0d4 !important;
+  --el-text-color-regular: #c8bfb0 !important;
+  --el-text-color-secondary: #b8a898 !important;
+  --el-text-color-placeholder: #887e72 !important;
+  --el-text-color-disabled: #786e62 !important;
+  --el-border-color: #6a6458 !important;
+  --el-border-color-light: #7a7468 !important;
+  --el-border-color-lighter: #605a50 !important;
+  --el-border-color-extra-light: #585248 !important;
+  --el-border-color-dark: #6a6458 !important;
+  --el-border-color-darker: #7a7468 !important;
+  --el-fill-color: #5a5450 !important;
+  --el-fill-color-dark: #484240 !important;
+  --el-fill-color-darker: #3e3a36 !important;
+  --el-fill-color-light: #544e48 !important;
+  --el-fill-color-lighter: #484240 !important;
+  --el-fill-color-extra-light: #484240 !important;
+  --el-fill-color-blank: #544e48 !important;
+  --el-mask-color: rgba(0, 0, 0, 0.4) !important;
+  --el-mask-color-extra-light: rgba(0, 0, 0, 0.3) !important;
+  --el-box-shadow: 0px 12px 32px 4px rgba(0, 0, 0, 0.3), 0px 8px 20px rgba(0, 0, 0, 0.2) !important;
+  --el-box-shadow-light: 0px 0px 12px rgba(0, 0, 0, 0.2) !important;
+  --el-box-shadow-lighter: 0px 0px 6px rgba(0, 0, 0, 0.15) !important;
+  --el-box-shadow-dark: 0px 16px 48px 16px rgba(0, 0, 0, 0.3), 0px 12px 32px rgba(0, 0, 0, 0.2) !important;
+  --el-color-black: #000000 !important;
+}
+
+/* Beat Element Plus's component-specific dark overrides */
+html.dark .el-card {
+  --el-card-bg-color: #544e48 !important;
+  --el-fill-color-blank: #544e48 !important;
+}
+html.dark .el-dialog {
+  --el-dialog-bg-color: #544e48 !important;
+}
+html.dark .el-button {
+  --el-button-disabled-text-color: rgba(232, 224, 212, 0.5) !important;
+}
+html.dark .el-empty {
+  --el-empty-fill-color-0: #000 !important;
+  --el-empty-fill-color-1: #4b4b52 !important;
+  --el-empty-fill-color-2: #36383d !important;
+  --el-empty-fill-color-3: #1e1e20 !important;
+  --el-empty-fill-color-4: #262629 !important;
+  --el-empty-fill-color-5: #202124 !important;
+  --el-empty-fill-color-6: #212224 !important;
+  --el-empty-fill-color-7: #1b1c1f !important;
+  --el-empty-fill-color-8: #1c1d1f !important;
+  --el-empty-fill-color-9: #18181a !important;
+}
+html.dark .el-select-dropdown {
+  --el-select-dropdown-bg-color: #544e48 !important;
+}
+html.dark .el-dropdown-menu {
+  --el-dropdown-menuItem-hover-fill: rgba(232, 224, 212, 0.1) !important;
+}
+html.dark .el-table {
+  --el-table-bg-color: #544e48 !important;
+  --el-table-tr-bg-color: #544e48 !important;
+  --el-table-header-bg-color: #484240 !important;
+  --el-table-row-hover-bg-color: rgba(232, 224, 212, 0.06) !important;
+}
+html.dark .el-input__wrapper {
+  --el-input-bg-color: #544e48 !important;
+  --el-input-border-color: #7a7468 !important;
+}
+html.dark .el-textarea__inner {
+  --el-input-bg-color: #544e48 !important;
+}
+html.dark .el-collapse {
+  --el-collapse-border-color: #6a6458 !important;
+}
+html.dark .el-collapse-item__header {
+  --el-collapse-header-bg-color: #544e48 !important;
+  --el-collapse-header-text-color: #e8e0d4 !important;
+}
+html.dark .el-collapse-item__wrap {
+  --el-collapse-content-bg-color: #484240 !important;
+}
+html.dark .el-tag {
+  --el-tag-bg-color: rgba(232, 224, 212, 0.1) !important;
+}
+html.dark .el-loading-mask {
+  background: rgba(72, 66, 64, 0.7) !important;
+}
+
+html.dark body {
+  background: #484240 !important;
+  color: #e8e0d4 !important;
+}
+html.dark ::-webkit-scrollbar-thumb {
+  background: var(--cn-border) !important;
+}
+
+html.dark .app-topbar {
+  background: var(--cn-paper-dark) !important;
+  border-bottom-color: var(--cn-border) !important;
+}
+html.dark .app-content {
+  background: var(--cn-paper) !important;
+}
+html.dark .chat-view {
+  background: var(--cn-paper) !important;
+}
+html.dark .app-sidebar-left {
+  background: var(--cn-paper-dark) !important;
+  border-right-color: var(--cn-border) !important;
+}
+html.dark .chat-content {
+  background: var(--cn-paper) !important;
+}
+html.dark .chat-header {
+  background: var(--cn-paper-dark) !important;
+  border-bottom-color: var(--cn-border) !important;
+}
+html.dark .chat-header .header-title span {
+  color: var(--cn-ink) !important;
+}
+html.dark .session-item {
+  border-bottom-color: var(--cn-border) !important;
+}
+html.dark .session-item:hover {
+  background: var(--cn-cloud) !important;
+}
+html.dark .session-item.active {
+  background: rgba(232, 93, 78, 0.15) !important;
+}
+html.dark .session-title {
+  color: var(--cn-ink) !important;
+}
+html.dark .session-preview {
+  color: var(--cn-ink-light) !important;
+}
+html.dark .chat-input {
+  border-top-color: var(--cn-border) !important;
+  background: var(--cn-paper-dark) !important;
+}
+html.dark .chat-input textarea {
+  background: var(--cn-paper-dark) !important;
+  color: var(--cn-ink) !important;
+  border-color: var(--cn-border-light) !important;
+}
+html.dark .el-input__wrapper,
+html.dark .el-textarea__inner {
+  background: var(--cn-paper-dark) !important;
+  border-color: var(--cn-border-light) !important;
+  color: var(--cn-ink) !important;
+}
+html.dark .msg-content {
+  background: var(--cn-paper-dark) !important;
+  color: var(--cn-ink) !important;
+  box-shadow: none !important;
+}
+html.dark .msg-user .msg-content {
+  background: rgba(232, 93, 78, 0.15) !important;
+}
+html.dark .msg-system .msg-content {
+  background: var(--cn-paper-dark) !important;
+  color: var(--cn-ink-light) !important;
+}
+html.dark .msg-sender {
+  color: var(--cn-ink-light) !important;
+}
+html.dark .msg-time {
+  color: var(--cn-ink-light) !important;
+}
+html.dark .code-block-wrapper {
+  border-color: var(--cn-border-light) !important;
+}
+html.dark .code-header {
+  background: var(--cn-paper-dark) !important;
+  color: var(--cn-ink-light) !important;
+}
+html.dark .context-menu {
+  background: var(--cn-paper-dark) !important;
+  border-color: var(--cn-border-light) !important;
+}
+html.dark .ctx-item {
+  color: var(--cn-ink) !important;
+}
+html.dark .ctx-item:hover {
+  background: var(--cn-cloud) !important;
+}
+html.dark .msg-ctx-menu {
+  background: var(--cn-paper-dark) !important;
+  border-color: var(--cn-border-light) !important;
+}
+html.dark .msg-ctx-item {
+  color: var(--cn-ink) !important;
+}
+html.dark .msg-ctx-item:hover {
+  background: var(--cn-cloud) !important;
+}
+
+/* ===== Agent 管理页面深色模式 ===== */
+html.dark .agent-card {
+  background: var(--cn-paper-dark) !important;
+  border-color: var(--cn-border) !important;
+}
+
+html.dark .agent-card:hover {
+  box-shadow: 0 6px 20px rgba(232, 93, 78, 0.12), 0 2px 8px rgba(0, 0, 0, 0.2) !important;
+}
+
+html.dark .agent-name {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .agent-desc {
+  color: var(--cn-ink-light) !important;
+}
+
+html.dark .agent-stats {
+  border-top-color: var(--cn-border) !important;
+}
+
+html.dark .stat-num {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .stat-title {
+  color: var(--cn-ink-light) !important;
+}
+
+html.dark .usecase-label {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .agent-meta {
+  border-top-color: var(--cn-border) !important;
+}
+
+html.dark .meta-label {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .agent-sidebar {
+  background: var(--cn-paper-dark) !important;
+  border-right-color: var(--cn-border) !important;
+}
+
+html.dark .mini-stat {
+  background: var(--cn-paper) !important;
+  border-color: var(--cn-border) !important;
+}
+
+html.dark .mini-stat-value {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .mini-stat-label {
+  color: var(--cn-ink-light) !important;
+}
+
+html.dark .sidebar-section-title {
+  color: var(--cn-ink-light) !important;
+}
+
+html.dark .category-item {
+  color: var(--cn-ink-light) !important;
+}
+
+html.dark .category-item:hover {
+  background: var(--cn-cloud) !important;
+  color: var(--cn-ink) !important;
+}
+
+html.dark .category-item.active {
+  background: rgba(232, 93, 78, 0.15) !important;
+  color: var(--cn-vermilion) !important;
+}
+
+html.dark .category-count {
+  background: var(--cn-paper) !important;
+  color: var(--cn-ink-light) !important;
+}
+
+/* Agent 详情弹窗 */
+html.dark .stat-block {
+  background: var(--cn-paper) !important;
+  border-color: var(--cn-border) !important;
+}
+
+html.dark .stat-block-label {
+  color: var(--cn-ink-light) !important;
+}
+
+html.dark .stat-block-value {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .config-value {
+  color: var(--cn-ink-light) !important;
+}
+
+html.dark .tab-desc {
+  color: var(--cn-ink-light) !important;
+}
+
+html.dark .form-hint {
+  color: var(--cn-ink-light) !important;
+}
+
+/* Agent 统计行 */
+html.dark .agent-stats-row {
+  background: var(--cn-paper-dark) !important;
+  border-color: var(--cn-border) !important;
+}
+
+html.dark .stats-label {
+  color: var(--cn-ink-light) !important;
+}
+
+html.dark .stats-value {
+  color: var(--cn-ink) !important;
+}
+
+/* 模型服务区域 */
+html.dark .model-service-section {
+  background: var(--cn-paper-dark) !important;
+  border-color: var(--cn-border) !important;
+}
+
+html.dark .service-card {
+  background: var(--cn-paper) !important;
+  border-color: var(--cn-border) !important;
+}
+
+html.dark .service-name {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .service-status {
+  color: var(--cn-ink-light) !important;
+}
+
+html.dark .agent-group .group-header {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .group-label {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .group-tab {
+  color: var(--cn-ink-light) !important;
+}
+
+html.dark .group-tab:hover {
+  color: var(--cn-vermilion) !important;
+}
+
+html.dark .group-tab.active {
+  color: var(--cn-vermilion) !important;
+  border-bottom-color: var(--cn-vermilion) !important;
+}
+
+html.dark .group-tabs {
+  border-bottom-color: var(--cn-border) !important;
+}
+
+/* Agent 详情弹窗深色模式 */
+html.dark .agent-detail-dialog {
+  background: var(--cn-paper-dark) !important;
+}
+
+html.dark .detail-header {
+  background: var(--cn-paper) !important;
+  border-bottom-color: var(--cn-border) !important;
+}
+
+html.dark .detail-section {
+  border-bottom-color: var(--cn-border) !important;
+}
+
+html.dark .detail-label {
+  color: var(--cn-ink-light) !important;
+}
+
+html.dark .detail-value {
+  color: var(--cn-ink) !important;
+}
+
+/* 添加 Agent 弹窗深色模式 */
+html.dark .add-agent-dialog {
+  background: var(--cn-paper-dark) !important;
+}
+
+html.dark .add-agent-dialog .el-dialog__header {
+  background: var(--cn-paper) !important;
+  border-bottom-color: var(--cn-border) !important;
+}
+
+html.dark .add-agent-dialog .el-dialog__body {
+  background: var(--cn-paper-dark) !important;
+  color: var(--cn-ink) !important;
+}
+
+/* Playground 深色模式 */
+html.dark .playground-panel {
+  background: var(--cn-paper-dark) !important;
+  border-color: var(--cn-border) !important;
+}
+
+html.dark .playground-header {
+  background: var(--cn-paper) !important;
+  border-bottom-color: var(--cn-border) !important;
+}
+
+html.dark .playground-input {
+  background: var(--cn-paper) !important;
+  color: var(--cn-ink) !important;
+  border-color: var(--cn-border) !important;
+}
+
+html.dark .playground-output {
+  background: var(--cn-paper) !important;
+  color: var(--cn-ink) !important;
+}
+
+/* ===== 聊天页面深色模式 ===== */
+html.dark .chat-header {
+  background: var(--cn-paper-dark) !important;
+  border-bottom-color: var(--cn-border) !important;
+}
+
+html.dark .chat-messages {
+  background: var(--cn-paper) !important;
+}
+
+html.dark .chat-empty {
+  background: var(--cn-paper) !important;
+}
+
+html.dark .chat-input {
+  background: var(--cn-paper-dark) !important;
+  border-top-color: var(--cn-border) !important;
+}
+
+html.dark .chat-input textarea {
+  background: var(--cn-paper-dark) !important;
+  color: var(--cn-ink) !important;
+  border-color: var(--cn-border-light) !important;
+}
+
+html.dark .mode-switch {
+  background: var(--cn-paper) !important;
+}
+
+html.dark .mode-switch:hover {
+  background: var(--cn-cloud) !important;
+}
+
+html.dark .mode-label {
+  color: var(--cn-ink-light) !important;
+}
+
+html.dark .mode-label.active {
+  color: var(--cn-indigo) !important;
+}
+
+html.dark .search-count {
+  color: var(--cn-ink-light) !important;
+}
+
+html.dark .system-msg {
+  color: var(--cn-ink-light) !important;
+}
+
+html.dark .empty-content h2 {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .empty-content p {
+  color: var(--cn-ink-light) !important;
+}
+
+/* ===== 工作流页面深色模式 ===== */
+html.dark .workflow-list {
+  background: var(--cn-paper) !important;
+}
+
+html.dark .workflow-card {
+  background: var(--cn-paper-dark) !important;
+  border-color: var(--cn-border) !important;
+}
+
+html.dark .workflow-card:hover {
+  border-color: var(--cn-vermilion) !important;
+}
+
+html.dark .workflow-name {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .workflow-desc {
+  color: var(--cn-ink-light) !important;
+}
+
+html.dark .workflow-meta {
+  color: var(--cn-ink-light) !important;
+  border-top-color: var(--cn-border) !important;
+}
+
+html.dark .workflow-editor {
+  background: var(--cn-paper) !important;
+}
+
+html.dark .workflow-toolbar {
+  background: var(--cn-paper-dark) !important;
+  border-bottom-color: var(--cn-border) !important;
+}
+
+/* ===== 设置页面深色模式 ===== */
+html.dark .settings-page {
+  background: var(--cn-paper) !important;
+  color: var(--cn-ink) !important;
+}
+
+html.dark .settings-section {
+  background: var(--cn-paper-dark) !important;
+  border-color: var(--cn-border) !important;
+}
+
+html.dark .section-title {
+  color: var(--cn-ink) !important;
+  border-bottom-color: var(--cn-border) !important;
+}
+
+html.dark .setting-item {
+  border-bottom-color: var(--cn-border) !important;
+}
+
+html.dark .setting-label {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .setting-desc {
+  color: var(--cn-ink-light) !important;
+}
+
+/* ===== 记忆页面深色模式 ===== */
+html.dark .memory-page {
+  background: var(--cn-paper) !important;
+  color: var(--cn-ink) !important;
+}
+
+html.dark .section-card {
+  background: var(--cn-paper-dark) !important;
+  border-color: var(--cn-border) !important;
+}
+
+html.dark .section-header h4 {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .layer-card {
+  background: var(--cn-paper) !important;
+}
+
+html.dark .layer-title {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .layer-desc {
+  color: var(--cn-ink-light) !important;
+}
+
+html.dark .fact-item {
+  background: var(--cn-paper-dark) !important;
+}
+
+html.dark .fact-key {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .fact-value {
+  color: var(--cn-ink-light) !important;
+}
+
+html.dark .stat-row {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .knowledge-item {
+  background: var(--cn-paper-dark) !important;
+}
+
+html.dark .knowledge-content {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .knowledge-meta {
+  color: var(--cn-ink-light) !important;
+}
+
+/* ===== 部署页面深色模式 ===== */
+html.dark .deploy-page {
+  background: var(--cn-paper) !important;
+  color: var(--cn-ink) !important;
+}
+
+html.dark .deploy-card {
+  background: var(--cn-paper-dark) !important;
+  border-color: var(--cn-border) !important;
+}
+
+html.dark .deploy-header {
+  background: var(--cn-paper) !important;
+  border-bottom-color: var(--cn-border) !important;
+}
+
+html.dark .deploy-title {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .deploy-content {
+  color: var(--cn-ink-light) !important;
+}
+
+/* ===== 共享聊天页面深色模式 ===== */
+html.dark .shared-chat {
+  background: var(--cn-paper) !important;
+  color: var(--cn-ink) !important;
+}
+
+html.dark .shared-header {
+  background: var(--cn-paper-dark) !important;
+  border-bottom-color: var(--cn-border) !important;
+}
+
+html.dark .shared-content {
+  background: var(--cn-paper) !important;
+}
+
+/* ===== Element Plus 组件深色模式覆盖 ===== */
+html.dark .el-dialog {
+  background: var(--cn-paper-dark) !important;
+  border-color: var(--cn-border) !important;
+}
+
+html.dark .el-dialog__header {
+  background: var(--cn-paper) !important;
+  border-bottom-color: var(--cn-border) !important;
+}
+
+html.dark .el-dialog__title {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .el-dialog__body {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .el-card {
+  background: var(--cn-paper-dark) !important;
+  border-color: var(--cn-border) !important;
+}
+
+html.dark .el-card__header {
+  background: var(--cn-paper) !important;
+  border-bottom-color: var(--cn-border) !important;
+  color: var(--cn-ink) !important;
+}
+
+html.dark .el-card__body {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .el-table {
+  background: var(--cn-paper-dark) !important;
+  color: var(--cn-ink) !important;
+}
+
+html.dark .el-table th {
+  background: var(--cn-paper) !important;
+  color: var(--cn-ink) !important;
+  border-bottom-color: var(--cn-border) !important;
+}
+
+html.dark .el-table td {
+  border-bottom-color: var(--cn-border) !important;
+  color: var(--cn-ink) !important;
+}
+
+html.dark .el-table tr:hover td {
+  background: var(--cn-cloud) !important;
+}
+
+html.dark .el-menu {
+  background: var(--cn-paper-dark) !important;
+  border-color: var(--cn-border) !important;
+}
+
+html.dark .el-menu-item {
+  color: var(--cn-ink-light) !important;
+}
+
+html.dark .el-menu-item:hover {
+  background: var(--cn-cloud) !important;
+  color: var(--cn-ink) !important;
+}
+
+html.dark .el-menu-item.is-active {
+  color: var(--cn-vermilion) !important;
+}
+
+html.dark .el-tabs__header {
+  background: var(--cn-paper-dark) !important;
+  border-bottom-color: var(--cn-border) !important;
+}
+
+html.dark .el-tabs__item {
+  color: var(--cn-ink-light) !important;
+}
+
+html.dark .el-tabs__item:hover {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .el-tabs__item.is-active {
+  color: var(--cn-vermilion) !important;
+}
+
+html.dark .el-tabs__active-bar {
+  background: var(--cn-vermilion) !important;
+}
+
+html.dark .el-select-dropdown {
+  background: var(--cn-paper-dark) !important;
+  border-color: var(--cn-border) !important;
+}
+
+html.dark .el-select-dropdown__item {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .el-select-dropdown__item:hover {
+  background: var(--cn-cloud) !important;
+}
+
+html.dark .el-select-dropdown__item.selected {
+  color: var(--cn-vermilion) !important;
+}
+
+html.dark .el-dropdown-menu {
+  background: var(--cn-paper-dark) !important;
+  border-color: var(--cn-border) !important;
+}
+
+html.dark .el-dropdown-menu__item {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .el-dropdown-menu__item:hover {
+  background: var(--cn-cloud) !important;
+}
+
+html.dark .el-popover {
+  background: var(--cn-paper-dark) !important;
+  border-color: var(--cn-border) !important;
+  color: var(--cn-ink) !important;
+}
+
+html.dark .el-tooltip__popper {
+  background: var(--cn-paper-dark) !important;
+  border-color: var(--cn-border) !important;
+  color: var(--cn-ink) !important;
+}
+
+html.dark .el-message-box {
+  background: var(--cn-paper-dark) !important;
+  border-color: var(--cn-border) !important;
+}
+
+html.dark .el-message-box__title {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .el-message-box__content {
+  color: var(--cn-ink-light) !important;
+}
+
+html.dark .el-notification {
+  background: var(--cn-paper-dark) !important;
+  border-color: var(--cn-border) !important;
+}
+
+html.dark .el-notification__title {
+  color: var(--cn-ink) !important;
+}
+
+html.dark .el-notification__content {
+  color: var(--cn-ink-light) !important;
+}
